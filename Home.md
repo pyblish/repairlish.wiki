@@ -1,5 +1,8 @@
 Welcome to the Repairlish project, the stethoscope for content.
 
+
+![image](https://cloud.githubusercontent.com/assets/2152766/13204424/a66ac434-d8c7-11e5-8223-3046637c1b7e.png)
+
 <br>
 <br>
 
@@ -44,10 +47,3 @@ What if you, the artist, could instead be given a curated list of options, sorte
 Like a doctor applying his stethoscope to your chest, so shall this tool be what you apply to your content to receive in real-time feedback on potential problems and available solutions. With a database of solutions developed by technical directors, tailored to solve specific issues, instantly accessible to an artist and sensitive to the context in which they are called.
 
 Introducing Repairlish.
-
-<br>
-<br>
-
-### Concept Art
-
-![image](https://cloud.githubusercontent.com/assets/2152766/13204424/a66ac434-d8c7-11e5-8223-3046637c1b7e.png)
