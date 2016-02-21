@@ -8,6 +8,7 @@ Welcome to the Repairlish project, the stethoscope for content.
 Repairlish enables developers to associate solutions to classes of content, for quick and interactive retrieval and application onto the offending area. In an environment where there developers are facilitating an artists workflow, Repairlish answers the questions.
 
 ```bash
+            Artist                                     Developer
    _________________________               ________________________________
   /                         \      |      /                                \
  | - What is wrong?          |     |     | - How do I provide guidance?     |
@@ -16,7 +17,6 @@ Repairlish enables developers to associate solutions to classes of content, for 
                                 o  |  o
                                 /| | |\
                                / | | | \
-            Artist                                     Developer
 ```
 
 <br>
